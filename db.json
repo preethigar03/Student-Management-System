@@ -1,0 +1,23 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "preethiga",
+      "department": "It",
+      "course": "java+python+css"
+    },
+    {
+      "id": 2,
+      "name": "durga",
+      "department": "cse",
+      "branch": "btech",
+      "course": "java"
+    },
+    {
+      "id": "3",
+      "name": "dharshini",
+      "department": "it",
+      "course": "c++and java"
+    }
+  ]
+}
